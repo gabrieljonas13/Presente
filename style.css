@@ -1,0 +1,263 @@
+:root {
+  --amarelo: #FFD84D;
+  --vermelho: #C62828;
+  --cinza: #333;
+  --cinza-claro: #f5f5f5;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  color: var(--cinza);
+  padding-top: 80px;
+}
+
+/* NAVBAR */
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: white;
+  border-bottom: 3px solid var(--amarelo);
+  z-index: 1000;
+}
+
+.nav-container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 15px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 1.4rem;
+  font-weight: 600;
+}
+
+.logo span {
+  color: var(--vermelho);
+}
+
+nav a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: var(--cinza);
+  font-weight: 500;
+  position: relative;
+}
+
+nav a::after {
+  content: "";
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+  width: 0%;
+  height: 2px;
+  background: var(--vermelho);
+  transition: .3s;
+}
+
+nav a:hover::after,
+nav a.active::after {
+  width: 100%;
+}
+
+/* HERO */
+.hero {
+  height: calc(100vh - 80px);
+  background: linear-gradient(var(--amarelo), white);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  color: var(--vermelho);
+}
+
+/* SEÇÕES */
+.section {
+  max-width: 1000px;
+  margin: auto;
+  padding: 80px 20px;
+}
+
+.section h2 {
+  color: var(--vermelho);
+  margin-bottom: 30px;
+}
+
+/* HISTÓRIA */
+.timeline {
+  display: grid;
+  gap: 20px;
+}
+
+.timeline div {
+  background: var(--cinza-claro);
+  padding: 25px;
+  border-radius: 15px;
+}
+
+/* MOMENTOS */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.grid img {
+  width: 100%;
+  border-radius: 15px;
+  cursor: pointer;
+}
+
+/* CARTA */
+.carta-box {
+  background: #fffdf2;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 10px 40px rgba(0,0,0,.1);
+}
+
+#textoCarta {
+  white-space: pre-line;
+  font-size: 1.2rem;
+  line-height: 1.8;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 30px;
+  background: var(--cinza-claro);
+}
+
+body {
+  animation: fade 0.6s ease;
+}
+
+@keyframes fade {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.menu-toggle {
+  display: none;
+  font-size: 1.8rem;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  nav {
+    position: absolute;
+    top: 80px;
+    right: 20px;
+    background: white;
+    border-radius: 15px;
+    padding: 20px;
+    display: none;
+    flex-direction: column;
+    box-shadow: 0 10px 30px rgba(0,0,0,.15);
+  }
+
+  nav a {
+    margin: 10px 0;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+}
+
+.animar {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: 0.6s;
+}
+
+.animar.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.heart {
+  animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.2); }
+  100% { transform: scale(1); }
+}
+
+/* MODAL DE FOTOS */
+.modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,.8);
+  justify-content: center;
+  align-items: center;
+  z-index: 2000;
+}
+
+.modal img {
+  max-width: 85%;
+  max-height: 85%;
+  border-radius: 20px;
+}
+
+.modal .fechar {
+  position: absolute;
+  top: 30px;
+  right: 40px;
+  font-size: 40px;
+  color: white;
+  cursor: pointer;
+}
+
+/* GRID MAIS SUAVE */
+.grid img {
+  transition: transform .3s, box-shadow .3s;
+}
+
+.grid img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 30px rgba(0,0,0,.25);
+}
+
+
+
+
+.foto-timeline {
+  display: flex;
+  justify-content: center;
+}
+
+.foto-timeline img {
+  width: 220px;        /* tamanho padrão */
+  height: 220px;       /* força todas ficarem iguais */
+  object-fit: cover;   /* corta sem deformar */
+  border-radius: 18px; /* cantos arredondados */
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+  border: 3px solid #b3002d;
+
+}
+
+

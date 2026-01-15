@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Nossos Momentos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <div class="nav-container">
+    <div class="logo">Gaby <span class="heart">❤️</span></div>
+
+    <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+
+    <nav id="menu">
+      <a href="index.html">Início</a>
+      <a href="historia.html">História</a>
+      <a href="momentos.html">Momentos</a>
+      <a href="carta.html">Carta</a>
+    </nav>
+  </div>
+</header>
+
+<section class="section">
+  <h2>Nossos Momentos</h2>
+  <p>Algumas lembranças que jamais vou esquecer</p>
+
+  <div class="grid animar">
+    <img src="Fotodefrentepromar.jpeg" onclick="abrirModal(this.src)">
+    <img src="maranatha.jpeg" onclick="abrirModal(this.src)">
+    <img src="aniversariode15.jpeg" onclick="abrirModal(this.src)">
+    <img src="Nocinema.jpeg" onclick="abrirModal(this.src)">
+    <img src="noshopping.jpeg" onclick="abrirModal(this.src)">
+    <img src="anonovo.jpeg" onclick="abrirModal(this.src)">
+    <img src="emcasa.jpeg" onclick="abrirModal(this.src)">
+    <img src="navo.jpeg" onclick="abrirModal(this.src)">
+    <img src="nochurrasco.jpeg" onclick="abrirModal(this.src)">
+    <img src="noaniversariodoisaac.jpeg" onclick="abrirModal(this.src)">
+    <img src="formatura.jpeg" onclick="abrirModal(this.src)">
+    <img src="blusacombinando.jpeg" onclick="abrirModal(this.src)">
+    <img src="foto1.jpeg" onclick="abrirModal(this.src)">
+    <img src="foto2.jpeg" onclick="abrirModal(this.src)">
+    <img src="foto3.jpeg" onclick="abrirModal(this.src)">
+    <img src="foto4.jpeg" onclick="abrirModal(this.src)">
+    <img src="foto5.jpeg" onclick="abrirModal(this.src)">
+    <img src="foto6.jpeg" onclick="abrirModal(this.src)">
+    <img src="foto7.jpeg" onclick="abrirModal(this.src)">
+    <img src="foto8.jpeg" onclick="abrirModal(this.src)">
+    <img src="foto9.jpeg" onclick="abrirModal(this.src)">
+    <img src="foto10.jpeg" onclick="abrirModal(this.src)">
+  </div>
+</section>
+
+<!-- MODAL -->
+<div id="modal" class="modal">
+  <span class="fechar" onclick="fecharModal()">×</span>
+  <img id="modalImg">
+</div>
+
+<footer>
+  <p>Memórias que eu guardo com carinho ❤️</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
